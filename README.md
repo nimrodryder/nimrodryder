@@ -6,7 +6,6 @@ I build AI agents and the tests that check what they claim.
 ## Work
 - **[Holotype](https://holotype.science)**: a benchmark for AI research agents on rewired copies of a simulated fruit fly brain, with answer keys sealed before any agent runs. Pilot complete; preprint in preparation. Code is released with the preprint.
 - **[Eidolum](https://eidolum.com)**: a live platform that scores 577,000+ financial analyst predictions against what actually happened.
-- **NeurIPS 2026 EEG Foundation Challenge, Track 3**: predicting sleep onset from consumer EEG (Muse). Results after 21 November 2026.
 - **[nimrodryder.com](https://nimrodryder.com)**: my site, with an interactive rendering of the fruit fly brain's feeding pathway from the FlyWire connectome.
 
 ## How I work
