@@ -1,7 +1,7 @@
 # Nimrod Ryder
 AI engineer · LLM agents and evaluation
 
-I build AI agents and the tests that check what they claim.
+I build AI agents and the tests that check whether models, of AI or of the brain, are actually right.
 
 ## Work
 - **[Holotype](https://holotype.science)**: a benchmark for AI research agents on rewired copies of a simulated fruit fly brain, with answer keys sealed before any agent runs. Pilot complete; preprint in preparation. Code is released with the preprint.
