@@ -1,17 +1,20 @@
 # Nimrod Ryder
-AI engineer · LLM agents and evaluation
+AI Engineer · Agents, Data & Evaluation
 
-I build AI agents and the tests that check whether models, of AI or of the brain, are actually right.
+I build AI and data systems, and measure what they actually do.
 
 ## Work
-- **[Holotype](https://holotype.science)**: a benchmark for AI research agents on rewired copies of a simulated fruit fly brain, with answer keys sealed before any agent runs. Pilot complete; preprint in preparation. Code is released with the preprint.
-- **[Eidolum](https://eidolum.com)**: a live platform that scores 577,000+ financial analyst predictions against what actually happened.
-- **[nimrodryder.com](https://nimrodryder.com)**: my site, with an interactive rendering of the fruit fly brain's feeding pathway from the FlyWire connectome.
+- **[Holotype](https://holotype.science)**: a sealed benchmark that tests whether language-model agents can find hidden edits in a simulated fruit fly brain by running experiments, not by recalling papers. 360 scored agent runs on six sealed brains. Preprint (Dec 2026): [doi:10.5281/zenodo.24727443](https://doi.org/10.5281/zenodo.24727443). Code, registrations and records: [doi:10.5281/zenodo.24672881](https://doi.org/10.5281/zenodo.24672881).
+- **[Eidolum](https://eidolum.com)** ([code](https://github.com/nimrodryder/eidolum)): a live platform that tracks 577,000+ public stock predictions from analysts and social media and scores them against real market data. FastAPI, PostgreSQL and React, with 42 scheduled jobs and 160+ tests in CI.
+  - **[Eidolum MCP server](https://github.com/nimrodryder/eidolum/tree/main/mcp)**: five read-only tools that let an AI assistant query the scored predictions. [Demo video](https://nimrodryder.com/eidolum-mcp).
+  - **[Power BI dashboard](https://github.com/nimrodryder/stock-prediction-accuracy-powerbi)**: star schema, DAX measures and Power Query on a 25,000-prediction sample pulled from PostgreSQL with SQL.
+  - **[n8n ETL workflow](https://github.com/nimrodryder/n8n-eod-prices-etl)**: Eidolum's nightly prices job rebuilt in n8n (REST API, validation, PostgreSQL load, retries, error logging) and checked row by row against the Python version.
+- **[nimrodryder.com](https://nimrodryder.com)**: case studies for each project, plus an interactive rendering of the fruit fly brain's feeding pathway from the FlyWire connectome.
 
 ## How I work
 Decide before looking. Audit my own claims. Keep the failures in the record.
 
 ## Also
-Jiu Jitsu World Champion, 3× World Games gold medalist.
+Jiu Jitsu World Champion, 3× European Champion, 3× World Games gold medalist.
 
-[Website](https://nimrodryder.com) · [Holotype](https://holotype.science) · [Eidolum](https://eidolum.com) · [LinkedIn](https://www.linkedin.com/in/nimrod-ryder-956007286) · [ORCID](https://orcid.org/0009-0001-7609-0810) · [Email](mailto:nimrodryder@gmail.com)
+[Website](https://nimrodryder.com) · [Holotype](https://holotype.science) · [Eidolum](https://eidolum.com) · [LinkedIn](https://www.linkedin.com/in/nimrodryder) · [ORCID](https://orcid.org/0009-0001-7609-0810) · [Email](mailto:nimrodryder@gmail.com)
